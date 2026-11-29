@@ -1,0 +1,132 @@
+/* 夢川夢ちゃん 非公式ファンサイト - スマホ優先のデザイン */
+/* 色は夢ちゃんのカラーパレット（本人が送ってくれた画像から取得） */
+
+:root {
+  --main-color: #CC7FC7; /* 夢ちゃんピンク */
+  --accent-color: #93B8ED; /* 夢ちゃんブルー */
+  --pale-color: #CBDDF5; /* うすい水色 */
+  --bg-color: #CBDDF5;
+  --text-color: #4a3a42;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  background: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.8;
+}
+
+.hero {
+  background: linear-gradient(160deg, var(--main-color), var(--accent-color));
+  color: #fff;
+  text-align: center;
+  padding: 48px 20px 40px;
+}
+
+.hero-label { font-size: 14px; margin: 0 0 8px; }
+.hero h1 { font-size: 30px; line-height: 1.4; margin: 0 0 8px; }
+.hero-sub { font-size: 15px; margin: 0; }
+
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 12px;
+  background: #fff;
+  position: sticky;
+  top: 0;
+}
+.nav a {
+  color: var(--main-color);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+}
+.nav a.current { border-bottom: 3px solid var(--main-color); }
+
+main { max-width: 640px; margin: 0 auto; padding: 16px 20px 32px; }
+
+section {
+  margin-bottom: 24px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 8px 20px 20px;
+}
+section h2 {
+  font-size: 20px;
+  border-left: 6px solid var(--main-color);
+  padding-left: 10px;
+}
+section h3 { font-size: 16px; margin-bottom: 4px; }
+section p { margin: 8px 0; }
+
+.button {
+  display: inline-block;
+  background: var(--main-color);
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 12px 28px;
+  border-radius: 999px;
+  margin: 12px 0;
+}
+.button-sub { background: #fff; color: var(--main-color); border: 2px solid var(--main-color); }
+
+.note { font-size: 13px; color: #8a7a80; }
+
+/* プロフィールの表 */
+.profile-table { width: 100%; border-collapse: collapse; }
+.profile-table th, .profile-table td {
+  text-align: left;
+  padding: 8px 6px;
+  border-bottom: 1px solid var(--pale-color);
+  font-size: 14px;
+  vertical-align: top;
+}
+.profile-table th { color: var(--main-color); white-space: nowrap; width: 34%; }
+
+/* 年表 */
+.timeline { list-style: none; padding: 0; margin: 0; }
+.timeline li {
+  padding: 10px 0 10px 14px;
+  border-left: 3px solid var(--pale-color);
+  position: relative;
+}
+.timeline .date { font-weight: bold; color: var(--main-color); font-size: 13px; }
+.timeline p { margin: 2px 0; }
+
+/* FAギャラリー */
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.gallery figure { margin: 0; }
+.gallery .frame {
+  background: var(--pale-color);
+  border-radius: 12px;
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 13px;
+}
+.gallery figcaption { font-size: 12px; color: #8a7a80; margin-top: 4px; }
+
+/* リンク集 */
+.link-list { list-style: none; padding: 0; margin: 0; }
+.link-list li { margin: 10px 0; }
+.link-list a { color: var(--main-color); font-weight: bold; text-decoration: none; }
+
+footer {
+  text-align: center;
+  font-size: 12px;
+  color: #8a7a80;
+  padding: 24px 20px 32px;
+  background: #fff;
+}
