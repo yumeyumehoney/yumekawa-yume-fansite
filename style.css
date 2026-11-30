@@ -42,6 +42,7 @@ body {
   border-bottom: 1px solid var(--pale-color);
   position: sticky;
   top: 0;
+  z-index: 10;
 }
 .nav a {
   color: var(--main-color);
@@ -152,3 +153,10 @@ footer {
 .song-card:hover { border-color: var(--main-color); }
 .song-title { display: block; font-weight: bold; color: #4a3a40; }
 .song-play { display: block; margin-top: 4px; font-size: 13px; color: var(--main-color); font-weight: bold; }
+
+/* スマホではプロフィールの表を2段組に */
+@media (max-width: 640px) {
+  .profile-table th, .profile-table td { display: block; width: auto; }
+  .profile-table th { white-space: normal; padding-bottom: 0; border-bottom: none; }
+  .profile-table td { padding-top: 2px; }
+}
