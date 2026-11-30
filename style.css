@@ -5,7 +5,7 @@
   --main-color: #CC7FC7; /* 夢ちゃんピンク */
   --accent-color: #93B8ED; /* 夢ちゃんブルー */
   --pale-color: #CBDDF5; /* うすい水色 */
-  --bg-color: #CBDDF5;
+  --bg-color: #F7FAFE;
   --text-color: #4a3a42;
 }
 
@@ -20,11 +20,13 @@ body {
 }
 
 .hero {
-  background: linear-gradient(160deg, var(--main-color), var(--accent-color));
-  color: #fff;
+  background: linear-gradient(160deg, #FDF3FB, var(--pale-color));
+  color: var(--text-color);
   text-align: center;
   padding: 48px 20px 40px;
 }
+.hero h1 { color: var(--main-color); }
+.hero-label { color: var(--accent-color); font-weight: bold; }
 
 .hero-label { font-size: 14px; margin: 0 0 8px; }
 .hero h1 { font-size: 30px; line-height: 1.4; margin: 0 0 8px; }
@@ -37,6 +39,7 @@ body {
   flex-wrap: wrap;
   padding: 12px;
   background: #fff;
+  border-bottom: 1px solid var(--pale-color);
   position: sticky;
   top: 0;
 }
@@ -53,8 +56,10 @@ main { max-width: 640px; margin: 0 auto; padding: 16px 20px 32px; }
 section {
   margin-bottom: 24px;
   background: #fff;
+  border: 1px solid var(--pale-color);
   border-radius: 16px;
   padding: 8px 20px 20px;
+  box-shadow: 0 2px 8px rgba(147, 184, 237, .12);
 }
 h1, h2 { font-weight: 900; }
 section h2 {
@@ -130,4 +135,5 @@ footer {
   color: #8a7a80;
   padding: 24px 20px 32px;
   background: #fff;
+  border-top: 1px solid var(--pale-color);
 }
