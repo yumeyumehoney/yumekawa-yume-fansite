@@ -141,3 +141,14 @@ footer {
 /* 動画埋め込み（16:9） */
 .movie-wrap { position: relative; padding-top: 56.25%; margin: 12px 0; }
 .movie-wrap iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; border-radius: 12px; }
+
+/* 歌みたのテキストカード */
+.song-list { display: grid; gap: 12px; margin-top: 12px; }
+.song-card {
+  display: block; background: #fff; border: 2px solid var(--sub-color);
+  border-radius: 14px; padding: 14px 18px; text-decoration: none;
+  box-shadow: 0 2px 8px rgba(147, 184, 237, 0.18);
+}
+.song-card:hover { border-color: var(--main-color); }
+.song-title { display: block; font-weight: bold; color: #4a3a40; }
+.song-play { display: block; margin-top: 4px; font-size: 13px; color: var(--main-color); font-weight: bold; }
