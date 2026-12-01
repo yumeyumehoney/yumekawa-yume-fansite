@@ -32,6 +32,12 @@ body {
 .title-row { display: flex; align-items: center; justify-content: center; gap: 10px; }
 .honey-pot { width: 42px; height: 42px; flex: none; }
 .honey-pot-flip { transform: scaleX(-1); }
+.hero-label.site-name {
+  background: linear-gradient(92deg, #F2AC0D 10%, #DE8F06 90%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
 .hero h1.site-title {
   background: linear-gradient(92deg, #F2AC0D 10%, #DE8F06 90%);
   -webkit-background-clip: text;
