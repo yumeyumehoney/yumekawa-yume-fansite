@@ -26,6 +26,14 @@ body {
   padding: 48px 20px 40px;
 }
 .hero h1 { color: var(--main-color); }
+.hero { position: relative; overflow: hidden; }
+.deco { position: absolute; pointer-events: none; }
+.deco-star { width: 40px; right: 22px; top: 12px; fill: #93B8ED; opacity: .95; }
+.deco-heart { width: 34px; right: 58px; bottom: 14px; fill: #CC7FC7; opacity: .8; }
+.deco-candy { width: 38px; left: 26px; top: 10px; fill: #CC7FC7; opacity: .85; }
+.title-row { display: flex; align-items: center; justify-content: center; gap: 10px; }
+.honey-pot { width: 42px; height: 42px; flex: none; }
+.honey-pot-flip { transform: scaleX(-1); }
 .hero h1.site-title {
   background: linear-gradient(92deg, #F2AC0D 10%, #DE8F06 90%);
   -webkit-background-clip: text;
