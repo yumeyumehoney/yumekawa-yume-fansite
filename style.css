@@ -26,6 +26,12 @@ body {
   padding: 48px 20px 40px;
 }
 .hero h1 { color: var(--main-color); }
+.hero h1.site-title {
+  background: linear-gradient(92deg, #F2AC0D 10%, #DE8F06 90%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
 .hero-label { color: var(--accent-color); font-weight: bold; }
 
 .hero-label { font-size: 14px; margin: 0 0 8px; }
