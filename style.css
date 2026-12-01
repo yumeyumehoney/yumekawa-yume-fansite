@@ -28,6 +28,8 @@ body {
 .hero h1 { color: var(--main-color); }
 .hero { position: relative; overflow: hidden; }
 .deco { position: absolute; pointer-events: none; }
+.deco-unicorn-img { width: 108px; left: 4px; bottom: 2px; fill: #93B8ED; opacity: .55; }
+.hero-label, .title-row, .hero-sub { position: relative; }
 .title-row { display: flex; align-items: center; justify-content: center; gap: 10px; }
 .honey-pot { width: 42px; height: 42px; flex: none; }
 .honey-pot-flip { transform: scaleX(-1); }
