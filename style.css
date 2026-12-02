@@ -209,3 +209,16 @@ footer {
   font-weight: bold;
 }
 main section { scroll-margin-top: 20px; }
+
+/* 年表などのNEWバッジ（追加から7日で自動的に消える） */
+.new-badge {
+  display: inline-block;
+  background: var(--main-color);
+  color: #fff;
+  font-size: 11px;
+  font-weight: bold;
+  border-radius: 999px;
+  padding: 1px 8px;
+  margin-left: 8px;
+  vertical-align: middle;
+}
