@@ -192,3 +192,20 @@ footer {
   .title-jar { width: 33px; height: 50px; }
   .title-row { gap: 6px; }
 }
+
+/* 年表の月ジャンプ */
+.month-nav { margin: 10px 0 2px; }
+.month-nav .year-label { font-weight: bold; color: var(--main-color); margin-right: 6px; }
+.month-nav a {
+  display: inline-block;
+  padding: 4px 13px;
+  margin: 0 4px 8px 0;
+  border-radius: 999px;
+  background: #fff;
+  border: 2px solid var(--pale-color);
+  color: var(--text-color);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+}
+main section { scroll-margin-top: 20px; }
