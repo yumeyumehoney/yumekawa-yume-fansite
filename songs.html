@@ -138,5 +138,15 @@
   <p>&copy; 2027 ゆめはちみつの部屋（夢川夢さん非公式ファンサイト）</p>
 </footer>
 
+<script>
+(function(){
+  var today = new Date(); today.setHours(0,0,0,0);
+  document.querySelectorAll('.new-badge').forEach(function(el){
+    var added = new Date(el.getAttribute('data-added') + 'T00:00:00');
+    var days = Math.floor((today - added) / 86400000);
+    if (isNaN(days) || days < 0 || days >= 7) { el.style.display = 'none'; }
+  });
+})();
+</script>
 </body>
 </html>
